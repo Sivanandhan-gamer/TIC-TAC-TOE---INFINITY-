@@ -1,0 +1,5 @@
+{
+  "name": "Ultimate Tic-Tac-Toe Royale",
+  "description": "A polished Tic-Tac-Toe experience featuring local multiplayer, an unbeatable AI powered by the Minimax algorithm, and smooth animations.",
+  "requestFramePermissions": []
+}
